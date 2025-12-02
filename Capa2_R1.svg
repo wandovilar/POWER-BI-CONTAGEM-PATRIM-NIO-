@@ -1,0 +1,44 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Capa_R1" clip-path="url(#clip0_1_851)">
+<rect width="1280" height="720" fill="white"/>
+<rect id="quadro_gradiente" opacity="0.22" width="1280" height="720" rx="27" fill="url(#paint0_linear_1_851)"/>
+<path id="quadro_recorde" opacity="0.58" d="M435.836 700H20V20H377.39L659.5 393L941.61 20H957.618L435.836 700ZM1260 700H851.793L1260 168.013V700Z" fill="white"/>
+<path id="Line 1" opacity="0.19" d="M1260 291L1040 563" stroke="url(#paint1_linear_1_851)" stroke-width="4" stroke-linecap="round"/>
+<path id="Line 2" opacity="0.19" d="M1260 376L1112 563" stroke="url(#paint2_linear_1_851)" stroke-width="4" stroke-linecap="round"/>
+<g id="QUADRO_MENU" opacity="0.4" filter="url(#filter0_d_1_851)">
+<path d="M204.674 652.88C203.613 670.548 175.525 684.733 139.748 685.478C130.127 685.679 120.215 685.831 110.148 685.914C105.381 685.954 100.69 685.975 96.1065 685.985C77.4343 686.024 59.3855 682.311 46.0695 675.694C32.7534 669.076 25.3034 660.116 25.4157 650.853L31.8483 120.375C32.075 101.681 62.4564 86.8 100.148 86.9211C107.206 86.9438 114.379 86.9958 121.608 87.0834C128.864 87.1712 136.059 87.2923 143.139 87.4412L144.899 87.4898C181.74 88.7225 210.815 104.13 210.61 122.526L204.704 652.037L204.674 652.88Z" fill="url(#paint3_linear_1_851)"/>
+</g>
+<text id="MENU" fill="black" xml:space="preserve" style="white-space: pre" font-family="IM FELL Double Pica SC" font-size="24" letter-spacing="0em"><tspan x="76.9375" y="127.506">MENU</tspan></text>
+</g>
+<defs>
+<filter id="filter0_d_1_851" x="25.4145" y="86.9203" width="194.196" height="607.065" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="5" dy="4"/>
+<feGaussianBlur stdDeviation="2"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1_851"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1_851" result="shape"/>
+</filter>
+<linearGradient id="paint0_linear_1_851" x1="4.85999e-06" y1="255" x2="1280" y2="500.5" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FCE404"/>
+<stop offset="1" stop-color="#040404"/>
+</linearGradient>
+<linearGradient id="paint1_linear_1_851" x1="1259.61" y1="290.686" x2="1039.61" y2="562.686" gradientUnits="userSpaceOnUse">
+<stop stop-color="#D6C401"/>
+<stop offset="1" stop-color="#666666"/>
+</linearGradient>
+<linearGradient id="paint2_linear_1_851" x1="1259.61" y1="375.69" x2="1111.61" y2="562.69" gradientUnits="userSpaceOnUse">
+<stop stop-color="#D6C401"/>
+<stop offset="1" stop-color="#666666"/>
+</linearGradient>
+<linearGradient id="paint3_linear_1_851" x1="293.176" y1="314.331" x2="-59.8397" y2="323.837" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFF8B3"/>
+<stop offset="0.836538" stop-color="#716C43"/>
+</linearGradient>
+<clipPath id="clip0_1_851">
+<rect width="1280" height="720" fill="white"/>
+</clipPath>
+</defs>
+</svg>
